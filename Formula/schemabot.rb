@@ -8,17 +8,17 @@ class Schemabot < Formula
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/block/schemabot/releases/download/v0.1.83/schemabot_0.1.83_darwin_arm64.tar.gz"
-    sha256 "092a51c32b4a11d057fff9c8b822aaae6f5d296e7ca580ed4225b8e55c703ea8"
+    url "https://github.com/block/schemabot/releases/download/v0.1.90/schemabot_0.1.90_darwin_arm64.tar.gz"
+    sha256 "a24acedcfb940f4b6a6cda1964086898e61713a41522e83fb9ef8f3a8046cdc3"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/block/schemabot/releases/download/v0.1.83/schemabot_0.1.83_linux_arm64.tar.gz"
-      sha256 "60792b75c1dc87bba92b7790531a216e78a46e832035c0bc3caae83f8f7e4d2d"
+      url "https://github.com/block/schemabot/releases/download/v0.1.90/schemabot_0.1.90_linux_arm64.tar.gz"
+      sha256 "7788f310ac1e47a18f8c6922fb007adcb9bee80bc98231df05c1f50f6c48c490"
     else
-      url "https://github.com/block/schemabot/releases/download/v0.1.83/schemabot_0.1.83_linux_amd64.tar.gz"
-      sha256 "5db793305c87bf808d484ebd600b435ac02c7d7cf7e4a1ca74cee07676fa6890"
+      url "https://github.com/block/schemabot/releases/download/v0.1.90/schemabot_0.1.90_linux_amd64.tar.gz"
+      sha256 "91bedfb980da8dcc2ea9458c2625edc82de17c79b5aca86c2f206f63afb24c9e"
     end
   end
 
