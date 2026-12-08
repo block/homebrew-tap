@@ -5,8 +5,8 @@
 class Ghost < Formula
   desc "Product-surface composition fingerprints, checks, review, and comparison"
   homepage "https://github.com/block/ghost"
-  url "https://github.com/block/ghost/releases/download/design-intelligence-ghost@0.36.0/design-intelligence-ghost-0.36.0.tgz"
-  sha256 "bd168b0a3e360aa97c42c7adcc4bf612f0b147131d72226ca7e60f69fc5a977e"
+  url "https://github.com/block/ghost/releases/download/design-intelligence-ghost@0.37.0/design-intelligence-ghost-0.37.0.tgz"
+  sha256 "4d09fe4dabce8e51b00023388d5b0adbd48208d5f8ef95662ce7301e5aa6df8d"
   license "Apache-2.0"
 
   depends_on "node"
