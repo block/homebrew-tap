@@ -4,21 +4,21 @@ class Cachew < Formula
   license "Apache-2.0"
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/block/cachew/releases/download/v0.5.7/cachew-darwin-arm64.tar.gz"
-      sha256 "a27f701e587e52692af09ac9c364b1956d68e48340db2fedbbd07d7b1739d3b3"
+      url "https://github.com/block/cachew/releases/download/v0.8.7/cachew-darwin-arm64.tar.gz"
+      sha256 "d95c5e26de272b1aa007a60d1e940b6d77b8209eff911c910d3d348e91b2e11f"
     else
-      url "https://github.com/block/cachew/releases/download/v0.5.7/cachew-darwin-amd64.tar.gz"
-      sha256 "a7c9ead4d39a51c23202c4485b9be08702c010127b46934db7544d30d0e309ae"
+      url "https://github.com/block/cachew/releases/download/v0.8.7/cachew-darwin-amd64.tar.gz"
+      sha256 "825fca1b34ae39e3bbd795f1f18f1d047784ed93a2d1011aa8eba9de0a9e1286"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/block/cachew/releases/download/v0.5.7/cachew-linux-arm64.tar.gz"
-      sha256 "b706ebb78a9800617955a9f6b0634ad76915c7cbc3f1d0d7b624f2eaaf126004"
+      url "https://github.com/block/cachew/releases/download/v0.8.7/cachew-linux-arm64.tar.gz"
+      sha256 "2d5f388945d952754bdaea13762b5e6d046a3f24a92141395b001f6471e78c2e"
     else
-      url "https://github.com/block/cachew/releases/download/v0.5.7/cachew-linux-amd64.tar.gz"
-      sha256 "2ae9ee5c8e6bbe2170ef3cc33b61cdc7e2198079dfd662d215770407facf669c"
+      url "https://github.com/block/cachew/releases/download/v0.8.7/cachew-linux-amd64.tar.gz"
+      sha256 "603fad774d69cdd4916e8423df85b258b34012c8996c6550077f2caf5457b093"
     end
   end
 
