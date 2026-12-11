@@ -1,6 +1,7 @@
 # Release metadata is managed by .github/workflows/bump-formula.yaml.
 # Avoid manual edits to `url` and `sha256`; the bump workflow rewrites them.
 # Run: gh workflow run bump-formula.yaml -f repo=block/ghost -f formula=ghost -f tag=<tag> -f artifact_url=<artifact_url> [-f sha256=<sha256>]
+# Bottle CI rebuilds ghost when this formula changes.
 
 class Ghost < Formula
   desc "Product-surface composition fingerprints, checks, review, and comparison"
