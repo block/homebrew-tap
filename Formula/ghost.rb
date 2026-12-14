@@ -10,6 +10,14 @@ class Ghost < Formula
   sha256 "88c1b4825fcbe80fa356a03bf74b2f3c7aff7d4a14b1d76e3da6800247fe4684"
   license "Apache-2.0"
 
+  bottle do
+    root_url "https://ghcr.io/v2/block/tap"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "b0f4e966b690535baeb1b10df3bd1debb481ca3ef059ad78dd132f84e51db926"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "91ae2f5201fc78ee794aaf334830797c385fe70c29918392ffbcccaaf27bcffc"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "deb410d430cdc3543b2faefeb401b50852d9492bb547a036ba0d2c6b2fc56cc6"
+  end
+
   depends_on "node"
 
   def install
