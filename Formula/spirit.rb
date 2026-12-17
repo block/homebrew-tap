@@ -5,8 +5,8 @@
 class Spirit < Formula
   desc "Online schema change and data operations for MySQL 8.0+"
   homepage "https://github.com/block/spirit"
-  url "https://github.com/block/spirit/releases/download/v0.20.0/spirit_0.20.0_darwin_arm64.tar.gz"
-  sha256 "2e68a0cc2ee3affda021dc983b362b4f956971d7a97216342ff875eb442bb0bc"
+  url "https://github.com/block/spirit/releases/download/v0.21.0/spirit_0.21.0_darwin_arm64.tar.gz"
+  sha256 "59c6abce82cedefd60b6c20962b7a0968e1c2b659cc446caa2949ee72efac099"
   license "Apache-2.0"
   depends_on arch: :arm64
   depends_on :macos
