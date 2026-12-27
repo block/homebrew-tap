@@ -8,21 +8,21 @@ class PgSprite < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/block/pg-sprite/releases/download/v0.5.9/pg-sprite_0.5.9_darwin_arm64.tar.gz"
-      sha256 "5b16c117b665eec8530a4e4bf32db1960b47ba6a686610f17bf13cf67ed287d5"
+      url "https://github.com/block/pg-sprite/releases/download/v0.5.12/pg-sprite_0.5.12_darwin_arm64.tar.gz"
+      sha256 "f26ae4febfd3ded6897fc794ffb61637cd6745dfeb499b0055237e9077fa771b"
     else
-      url "https://github.com/block/pg-sprite/releases/download/v0.5.9/pg-sprite_0.5.9_darwin_amd64.tar.gz"
-      sha256 "ff05f8ceffe0470c2fb67130e2a43f7165eec53abf0c3916974f5f83d836807b"
+      url "https://github.com/block/pg-sprite/releases/download/v0.5.12/pg-sprite_0.5.12_darwin_amd64.tar.gz"
+      sha256 "74b9eb6d7856af79b0380547149848d1a306c6deeebd9bbad8bb204c3fc79545"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/block/pg-sprite/releases/download/v0.5.9/pg-sprite_0.5.9_linux_arm64.tar.gz"
-      sha256 "29a2f64d878186e780c83cfa82b4920902472e8078ea45c07ff2b4fa18f406fc"
+      url "https://github.com/block/pg-sprite/releases/download/v0.5.12/pg-sprite_0.5.12_linux_arm64.tar.gz"
+      sha256 "6668b886134cd8601cc43a16979218e20456a22077ba38c667eca2f45f971acd"
     else
-      url "https://github.com/block/pg-sprite/releases/download/v0.5.9/pg-sprite_0.5.9_linux_amd64.tar.gz"
-      sha256 "568c0fd42967b980e714d87c5a25568ff49a7c0bb367ba8d81afae71a46b3ca3"
+      url "https://github.com/block/pg-sprite/releases/download/v0.5.12/pg-sprite_0.5.12_linux_amd64.tar.gz"
+      sha256 "8eb9068d1e43e7fc7d7bb4b9d277b47cb1d4bc6844ba643f1a6a224ba5cf3351"
     end
   end
 
