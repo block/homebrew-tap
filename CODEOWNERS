@@ -17,7 +17,7 @@ Formula/lhm.rb @alecthomas
 Formula/pg-sprite.rb @aparajon @Kiran01bm
 Formula/qrgo.rb @afollestad
 Formula/radiography.rb @tcmulcahy @zach-klippenstein
-Formula/schemabot.rb @aparajon @Kiran01bm
+Formula/schemabot.rb @aparajon @Kiran01bm @morgo @jayjanssen @eeSeeGee @JashLal @jemiahw
 Formula/spirit.rb @aparajon
 Formula/stoic.rb @tcmulcahy
 Formula/trailblaze.rb @handstandsam @tcmulcahy
