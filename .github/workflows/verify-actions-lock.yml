@@ -7,6 +7,10 @@ on:
   pull_request:
   push:
     branches: [main]
+  # Daily, to catch that drift on main even when no PRs are opened.
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: read
